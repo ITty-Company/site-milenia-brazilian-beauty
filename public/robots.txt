@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://milenia-brazilian-beauty.krasnovaanastasiia.workers.dev/sitemap.xml

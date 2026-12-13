@@ -1,0 +1,10 @@
+{
+  // Milenia Brazilian Beauty (Beilerstroom 3, Tilburg): статичный сайт на Cloudflare Workers (только assets)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "milenia-brazilian-beauty",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
